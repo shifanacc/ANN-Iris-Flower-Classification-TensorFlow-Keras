@@ -120,7 +120,7 @@ ANN-Iris-Flower-Classification-TensorFlow-Keras/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/ANN-Iris-Flower-Classification-TensorFlow-Keras.git
+git clone https://github.com/shifanacc/ANN-Iris-Flower-Classification-TensorFlow-Keras.git
 ```
 
 2. Install dependencies
